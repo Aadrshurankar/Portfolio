@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aadrsh Urankar — Portfolio</title>
+  <desc id="desc">Web development, software testing, and data analytics</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820" />
+      <stop offset="1" stop-color="#171923" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d8ed" />
+      <stop offset="0.55" stop-color="#a99aff" />
+      <stop offset="1" stop-color="#c3e86a" />
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".045" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)" />
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" />
+  <circle cx="1060" cy="-25" r="245" fill="none" stroke="#a99aff" stroke-opacity=".13" stroke-width="2" />
+  <circle cx="1060" cy="-25" r="194" fill="none" stroke="#55d8ed" stroke-opacity=".11" stroke-width="2" />
+  <path d="M56 224H1144" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" />
+  <text x="64" y="75" fill="#9fb0c2" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="4">PORTFOLIO · PUNE, INDIA</text>
+  <text x="60" y="157" fill="#f5f7fa" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Aadrsh Urankar</text>
+  <text x="64" y="199" fill="#c7d2df" font-family="Segoe UI, Arial, sans-serif" font-size="22">Web Development  ·  Software Testing  ·  Data Analytics</text>
+  <text x="1080" y="273" text-anchor="end" fill="#aab6c5" font-family="Consolas, monospace" font-size="14" letter-spacing="2">LEARN · BUILD · IMPROVE</text>
+</svg>
